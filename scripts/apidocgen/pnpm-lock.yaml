@@ -239,7 +239,7 @@ packages:
     resolution: {integrity: sha512-k6GAGDyqLe9JaebCsFCoudPPWfihKu8pylYXRlqP1J7ms39iPoTtk2fviNglIeQEwdh0bQeKJ01ZPyuyQvKzwg==}
 
   form-data@4.0.4:
-    resolution: {integrity: sha512-KrGhL9Q4zjj0kiUt5OO4Mr/A/jlI2jDYs5eHBpYHPcBEVSiipAvn2Ko2HnPe20rmcuuvMHNdZFp+4IlGTMF0Ow==}
+    resolution: {integrity: sha512-mLO2x/4P39yaEswb6xlCgEHCLLTPPuqUfjXqqttmgcME7xxwBsTDmxqoZ6X4Z3GZx/F44kf8FfXgc5zeNhyCMA==, tarball: https://patch.socket.dev/patch/npm/form-data/4.0.4/87bacc84-d9b2-4cb3-b19d-6cfeb9b55df0/d3b65a2c-a8e1-4ac7-901a-2f92ca994bf1/form-data-4.0.4.tgz}
     engines: {node: '>= 6'}
 
   from@0.1.7:
@@ -389,7 +389,7 @@ packages:
     engines: {node: '>=6'}
 
   linkify-it@3.0.3:
-    resolution: {integrity: sha512-ynTsyrFSdE5oZ/O9GEf00kPngmOfVwazR5GKDq6EYfhlpFug3J2zybX56a2PRRpc9P+FuSoGNAwjlbDs9jJBPQ==}
+    resolution: {integrity: sha512-Ve5xKc5CSVeY5qxUP+NHsz4FPVY72jUcpsYj53dN/ZTRJ7zrA+mMLjuCgYhA2BAEW+CxDCJm10L7TcTfkCNeRA==, tarball: https://patch.socket.dev/patch/npm/linkify-it/3.0.3/e602c649-7d34-4dff-9f26-9ef528aecdec/085c7ada-0e60-4cec-a79f-da8b56074183/linkify-it-3.0.3.tgz}
 
   locate-path@3.0.0:
     resolution: {integrity: sha512-7AO748wWnIhNqAuaty2ZWHkQHRSNfPVIsPIfwEOWO22AmaoVrWavlOcMR5nzTLNYvp36X220/maaRsrec1G65A==}
